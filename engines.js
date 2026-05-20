@@ -7,7 +7,7 @@ window.ENGINES = {
     source: 'NASA',
     sourceClass: 'nasa',
     notes: [
-      'NOTES INSERTED HERE'
+      'In a conventional rocket, fuel and oxygen are mixed together and exploded in a combustion chamber. This produces hot gas, which is passed through a nozzle to generate thrust. In a liquid rocket, the propellants (fuel and oxygen) are stored separately as liquids in tanks. This would travel to Proxima Centauri in 80,000 years.'
     ],
     stats: [
       { label: 'TRAVEL TIME TO PROXIMA CENTAURI', value: '~80,000 years' },
@@ -27,7 +27,7 @@ window.ENGINES = {
     source: 'NSF',
     sourceClass: 'nsf',
     notes: [
-      'NOTES INSERTED HERE'
+      'The lightsail is a concept that requires you to create a sail out of nanoscopically thin material, which is propelled with an array of ultrapowerful lasers, capable of propelling it at one-fifth of the speed of light. This will travel to Alpha Centauri in 20 years, not 80,000 with the conventional rocket. The sail would need to be designed to handle constant, almost unfathomable light intensity, so it is quite a design challenge.'
     ],
     stats: [
       { label: 'TRAVEL TIME TO PROXIMA CENTAURI', value: '~20 years' },
@@ -47,7 +47,7 @@ window.ENGINES = {
     source: 'NASA',
     sourceClass: 'nasa',
     notes: [
-      'NOTES INSERTED HERE'
+      'Antimatter is a “mirror” particle. It has the same lifespan, but opposite charges and magnetic movement. When an antimatter particle comes in contact with a matter particle, they explode (for lack of a better term). Antimatter costs almost 62.5 trillion dollars per gram, and you need, with the most efficient rocket, 17 grams to get to Proxima Centauri. This makes it way too expensive for consideration in the 21st century, but viable in the 22nd or 23rd.'
     ],
     stats: [
       { label: 'TRAVEL TIME TO PROXIMA CENTAURI', value: '~10 years (est.)' },
@@ -67,7 +67,7 @@ window.ENGINES = {
     source: 'I4IS',
     sourceClass: 'i4is',
     notes: [
-      'NOTES INSERTED HERE'
+      'In a Z- Pinch fusion engine, a high current is driven through plasma, compressing it enough to start nuclear fusion. Nuclear fusion is where two atoms fuse together, creating a burst of energy, because normally, atoms cannot touch because of the magnetic field. This could reach Proxima Centauri in 100 years (4.2 light-years)'
     ],
     stats: [
       { label: 'TRAVEL TIME TO PROXIMA CENTAURI', value: '~100 years' },
@@ -87,7 +87,7 @@ window.ENGINES = {
     source: 'ANS',
     sourceClass: 'ans',
     notes: [
-        'NOTES INSERTED HERE'
+        'The nuclear pulse rocket basically drops nukes behind the rocket for propulsion. It would pulse every 6,000 seconds (12 minutes) for the most efficient thrust. A pulse means dropping a bomb in advance, and then, at the time for efficient thrust, detonating it. Theoretically, pulse duration can be extended to 100,000 seconds. You need radiation shielding for the crew. It would take 100-150 years to reach Proxima Centauri.'
     ],
     stats: [
       { label: 'TRAVEL TIME TO PROXIMA CENTAURI', value: '100–150 years' },
